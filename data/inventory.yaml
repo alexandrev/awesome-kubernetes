@@ -797095,20 +797095,15 @@ https://github.com/clastix/kamaji:
   gh_stars_per_month: 45.0
   momentum_score: 88.0
 https://www.youtube.com/playlist?list=PLfdgU1_-HAx8:
-  title: 'AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode
-    Official Course)'
+  title: AKS for IT Admins
   description: null
   year: N/A
   stars: 5
-  ai_summary: This official 36-episode Microsoft Learn video course serves as an architectural
-    bridge for traditional IT/Ops and VM administrators transitioning to container
-    orchestration on Azure Kubernetes Service (AKS). It systematically maps legacy
-    infrastructure primitives—such as virtual machines, networking, storage, and identity—to
-    cloud-native Kubernetes constructs, while introducing modern operational tooling
-    including AKS Automatic, Azure Copilot, and Azure SRE Agent. As a vendor-specific
-    managed service curriculum, it trades multi-cloud portability for deep Azure ecosystem
-    integration, making it an ideal onboarding resource for enterprise teams standardizing
-    on CNCF-conformant AKS.
+  ai_summary: Introduction to AKS for IT/Ops Admins helps infrastructure pros put
+    what they already know about VMs, networking, storage, identity and monitoring
+    to work with containers, Kubernetes and Azure Kubernetes Service (AKS). Microsoft
+    Principal Cloud Advocate Vinicius Apolinario explains each concept from an operations
+    point of view, then shows it in a hands-on demo.
   language: English
   resource_type: Course
   complexity: Intermediate
@@ -797151,6 +797146,7 @@ https://www.youtube.com/playlist?list=PLfdgU1_-HAx8:
   source_provenance: Official Microsoft Learn YouTube Playlist
   v1_section: Videos
   is_special: false
+  is_enriched: true
 https://jhooq.com/tools/cidr-calculator:
   title: 'jhooq.com: CIDR Calculator'
   description: '- Browser-based IPv4 and IPv6 CIDR calculator: usable hosts per subnet
@@ -804002,3 +803998,2794 @@ https://cert-agid.gov.it:
   youtube_mosaic: {}
   impact_score: 89
   category: eu-cloud-italy
+https://www.youtube.com/shorts/zMZMVEgTs0k:
+  title: '[S10/10] Snowflake Native Git + snow CLI + TF/Pulumi Zero-Secret [Short]'
+  description: "Combine Snowflake Native Git, snow CLI, and Terraform/Pulumi using
+    keyless OIDC or RSA key-pair auth. #Shorts\n\n\U0001F4DA Official References:\n•
+    Snowflake Native Git Integration: https://docs.snowflake.com/en/developer-guide/git/git-overview\n•
+    Snowflake CLI Guide: https://docs.snowflake.com/en/developer-guide/snowflake-cli/index\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Combine Snowflake Native Git, snow CLI, and Terraform/Pulumi using
+    keyless OIDC or RSA key-pair auth. #Shorts\n\n\U0001F4DA Official References:\n•
+    Snowflake Native Git Integration: https://docs.snowflake.com/en/developer-guide/git/git-overview\n•
+    Snowflake CLI Guide: https://docs.snowflake.com/en/developer-guide/snowflake-cli/index\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/IawBWlSYonc:
+  title: '[S09/10] Snowflake PR Pipelines: Zero-Copy Clone + dbt Slim CI [Short]'
+  description: "Run isolated TRANSIENT PR clones plus dbt state:modified+ --defer
+    across GitHub, ADO, GitLab, and Jenkins. #Shorts\n\n\U0001F4DA Official References:\n•
+    dbt Continuous Integration Docs: https://docs.getdbt.com/docs/deploy/continuous-integration\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Run isolated TRANSIENT PR clones plus dbt state:modified+ --defer across
+    GitHub, ADO, GitLab, and Jenkins. #Shorts\n\n\U0001F4DA Official References:\n•
+    dbt Continuous Integration Docs: https://docs.getdbt.com/docs/deploy/continuous-integration\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/uLVrcHY6-Ac:
+  title: '[S08/10] Stop the 60s Wake-Up & Staging Credit Leak (€) [Short]'
+  description: "Fix chatty polling, attach Resource Monitors (75/95/100%), and mark
+    staging schemas TRANSIENT. #Shorts\n\n\U0001F4DA Official References:\n• Snowflake
+    Key Concepts: https://docs.snowflake.com/en/user-guide/intro-key-concepts\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Fix chatty polling, attach Resource Monitors (75/95/100%), and mark
+    staging schemas TRANSIENT. #Shorts\n\n\U0001F4DA Official References:\n• Snowflake
+    Key Concepts: https://docs.snowflake.com/en/user-guide/intro-key-concepts\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/iNfh2viSO80:
+  title: '[S07/10] Cortex Analyst Semantic YAML & Snowflake Labs MCP [Short]'
+  description: "Stop hallucinated Text-to-SQL with verified semantic YAML models exposed
+    under RBAC via MCP. #Shorts\n\n\U0001F4DA Official References:\n• Snowflake Cortex
+    AISQL Docs: https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Stop hallucinated Text-to-SQL with verified semantic YAML models exposed
+    under RBAC via MCP. #Shorts\n\n\U0001F4DA Official References:\n• Snowflake Cortex
+    AISQL Docs: https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/-7YHt81flaY:
+  title: '[S06/10] Dynamic Tables vs. Apache Airflow 3 on Snowflake [Short]'
+  description: "Zero-overhead intra-Snowflake lag pipelines vs. cross-system orchestration
+    with Airflow 3. #Shorts\n\n\U0001F4DA Official References:\n• Airflow Snowflake
+    Provider: https://airflow.apache.org/docs/apache-airflow-providers-snowflake/stable/index.html\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Zero-overhead intra-Snowflake lag pipelines vs. cross-system orchestration
+    with Airflow 3. #Shorts\n\n\U0001F4DA Official References:\n• Airflow Snowflake
+    Provider: https://airflow.apache.org/docs/apache-airflow-providers-snowflake/stable/index.html\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/Z2EcXySHurA:
+  title: '[S05/10] Ban Daily ACCOUNTADMIN: OIDC, RSA & RBAC Roles [Short]'
+  description: "Separate SYSADMIN and SECURITYADMIN roles and authenticate CI pipelines
+    via OIDC or RSA key pairs. #Shorts\n\n\U0001F4DA Official References:\n• Snowflake
+    Terraform Provider: https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Separate SYSADMIN and SECURITYADMIN roles and authenticate CI pipelines
+    via OIDC or RSA key pairs. #Shorts\n\n\U0001F4DA Official References:\n• Snowflake
+    Terraform Provider: https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/Fkli43OwdJs:
+  title: '[S04/10] SPCS Explained for Kubernetes Engineers [Short]'
+  description: "Run OCI Docker and GPU workloads inside Snowflake with zero data egress
+    and default-deny networking. #Shorts\n\n\U0001F4DA Official References:\n• Snowpark
+    Container Services Overview: https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Run OCI Docker and GPU workloads inside Snowflake with zero data egress
+    and default-deny networking. #Shorts\n\n\U0001F4DA Official References:\n• Snowpark
+    Container Services Overview: https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/X9eqAmjjspE:
+  title: '[S03/10] Customer-Bucket Iceberg + Apache Polaris = Zero Lock-In [Short]'
+  description: "Keep Parquet data inside your own S3, ADLS, or GCS bucket and share
+    it across engines via Polaris. #Shorts\n\n\U0001F4DA Official References:\n• Snowflake
+    Iceberg Tables: https://docs.snowflake.com/en/user-guide/tables-iceberg\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Keep Parquet data inside your own S3, ADLS, or GCS bucket and share
+    it across engines via Polaris. #Shorts\n\n\U0001F4DA Official References:\n• Snowflake
+    Iceberg Tables: https://docs.snowflake.com/en/user-guide/tables-iceberg\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/dy0Ehko9rf8:
+  title: '[S02/10] Zero-Copy Cloning, Time Travel & Fail-Safe Explained [Short]'
+  description: "Instant branch clones, 90-day Time Travel, and when 7-day Fail-Safe
+    silently inflates staging storage. #Shorts\n\n\U0001F4DA Official References:\n•
+    Snowflake Key Concepts: https://docs.snowflake.com/en/user-guide/intro-key-concepts\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Instant branch clones, 90-day Time Travel, and when 7-day Fail-Safe
+    silently inflates staging storage. #Shorts\n\n\U0001F4DA Official References:\n•
+    Snowflake Key Concepts: https://docs.snowflake.com/en/user-guide/intro-key-concepts\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/k2taH4VPyZM:
+  title: '[S01/10] Snowflake 3-Layer Architecture in 60s (XS–6XL) [Short]'
+  description: "Centralized storage, isolated Virtual Warehouses, and Cloud Services
+    explained cleanly in 60 seconds. #Shorts\n\n\U0001F4DA Official References:\n•
+    Snowflake Key Concepts: https://docs.snowflake.com/en/user-guide/intro-key-concepts\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Centralized storage, isolated Virtual Warehouses, and Cloud Services
+    explained cleanly in 60 seconds. #Shorts\n\n\U0001F4DA Official References:\n•
+    Snowflake Key Concepts: https://docs.snowflake.com/en/user-guide/intro-key-concepts\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/watch?v=oxq3T-_cDXA:
+  title: 'Snowflake AI Data Cloud: Iceberg, SPCS K8s, IaC & Cortex AI | Podcast'
+  description: "Two-host NotebookLM Deep Dive podcast exploring Snowflake's 3-layer
+    SaaS architecture, native Apache Iceberg and Apache Polaris, SPCS managed Kubernetes
+    vs. external K8s/OpenShift 5, zero-ACCOUNTADMIN Terraform and Airflow 3, Cortex
+    AI semantic models and MCP, and practical credit FinOps in Euros (€).\n\n\U0001F4DA
+    Official References:\n• Snowflake Key Concepts: https://docs.snowflake.com/en/user-guide/intro-key-concepts\n•
+    Snowpark Container Services Overview: https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Two-host NotebookLM Deep Dive podcast exploring Snowflake's 3-layer
+    SaaS architecture, native Apache Iceberg and Apache Polaris, SPCS managed Kubernetes
+    vs. external K8s/OpenShift 5, zero-ACCOUNTADMIN Terraform and Airflow 3, Cortex
+    AI semantic models and MCP, and practical credit FinOps in Euros (€).\n\n\U0001F4DA
+    Official References:\n• Snowflake Key Concepts: https://docs.snowflake.com/en/user-guide/intro-key-concepts\n•
+    Snowpark Container Services Overview: https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/watch?v=j9lHbckaNZc:
+  title: '[06/06] Snowflake Multi-IaC & Zero-Copy Clone CI/CD Pipelines'
+  description: "Build zero-secret Snowflake CI/CD pipelines across GitHub Actions,
+    Azure DevOps, GitLab CI, and Jenkins combining Terraform/OpenTofu/Pulumi, snow
+    CLI, Schemachange, dbt Slim CI (state:modified+ --defer), ephemeral Zero-Copy
+    Clone PR databases with automatic teardown, and Snowflake Native Git Integration.\n\n\U0001F4DA
+    Official References:\n• Snowflake Native Git Integration: https://docs.snowflake.com/en/developer-guide/git/git-overview\n•
+    Snowflake CLI Guide: https://docs.snowflake.com/en/developer-guide/snowflake-cli/index\n•
+    Pulumi Snowflake Provider: https://www.pulumi.com/registry/packages/snowflake/\n•
+    dbt Continuous Integration Docs: https://docs.getdbt.com/docs/deploy/continuous-integration\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Build zero-secret Snowflake CI/CD pipelines across GitHub Actions,
+    Azure DevOps, GitLab CI, and Jenkins combining Terraform/OpenTofu/Pulumi, snow
+    CLI, Schemachange, dbt Slim CI (state:modified+ --defer), ephemeral Zero-Copy
+    Clone PR databases with automatic teardown, and Snowflake Native Git Integration.\n\n\U0001F4DA
+    Official References:\n• Snowflake Native Git Integration: https://docs.snowflake.com/en/developer-guide/git/git-overview\n•
+    Snowflake CLI Guide: https://docs.snowflake.com/en/developer-guide/snowflake-cli/index\n•
+    Pulumi Snowflake Provider: https://www.pulumi.com/registry/packages/snowflake/\n•
+    dbt Continuous Integration Docs: https://docs.getdbt.com/docs/deploy/continuous-integration\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/watch?v=IDJFu0_s2kw:
+  title: '[05/06] Cortex AI, Official MCP Server & Credit FinOps (€)'
+  description: "Serverless Cortex AISQL, hybrid RAG Cortex Search, verified YAML semantic
+    models in Cortex Analyst, and Snowflake-Labs/mcp—paired with credit FinOps guardrails
+    in Euros (€) against 60s wake-up billing and staging Fail-Safe bloat.\n\n\U0001F4DA
+    Official References:\n• Snowflake Cortex AISQL Docs: https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql\n•
+    AWS MWAA User Guide: https://docs.aws.amazon.com/mwaa/latest/userguide/what-is-mwaa.html\n•
+    Google Cloud Composer Overview: https://cloud.google.com/composer/docs/concepts/overview\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Serverless Cortex AISQL, hybrid RAG Cortex Search, verified YAML semantic
+    models in Cortex Analyst, and Snowflake-Labs/mcp—paired with credit FinOps guardrails
+    in Euros (€) against 60s wake-up billing and staging Fail-Safe bloat.\n\n\U0001F4DA
+    Official References:\n• Snowflake Cortex AISQL Docs: https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql\n•
+    AWS MWAA User Guide: https://docs.aws.amazon.com/mwaa/latest/userguide/what-is-mwaa.html\n•
+    Google Cloud Composer Overview: https://cloud.google.com/composer/docs/concepts/overview\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/watch?v=vsoDnS-Mfzc:
+  title: '[04/06] Zero-ACCOUNTADMIN Terraform, snow CLI, dbt & Airflow 3'
+  description: "Automating Virtual Warehouses, Resource Monitors, masking policies,
+    and functional RBAC with snowflakedb/snowflake Terraform using OIDC or RSA key-pair
+    auth—plus snow CLI, Schemachange, dbt, and Apache Airflow 3 vs. Dynamic Tables.\n\n\U0001F4DA
+    Official References:\n• Snowflake Terraform Provider: https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs\n•
+    dbt Documentation: https://docs.getdbt.com/\n• Airflow Snowflake Provider: https://airflow.apache.org/docs/apache-airflow-providers-snowflake/stable/index.html\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Automating Virtual Warehouses, Resource Monitors, masking policies,
+    and functional RBAC with snowflakedb/snowflake Terraform using OIDC or RSA key-pair
+    auth—plus snow CLI, Schemachange, dbt, and Apache Airflow 3 vs. Dynamic Tables.\n\n\U0001F4DA
+    Official References:\n• Snowflake Terraform Provider: https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs\n•
+    dbt Documentation: https://docs.getdbt.com/\n• Airflow Snowflake Provider: https://airflow.apache.org/docs/apache-airflow-providers-snowflake/stable/index.html\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/watch?v=6lvLS3JcQEk:
+  title: '[03/06] Snowpark Container Services (SPCS) vs. AKS, EKS, GKE & OpenShift
+    5'
+  description: "Translating SPCS Image Repositories, Compute Pools, Service Spec YAML,
+    and default-deny External Access Integrations into Kubernetes concepts—and deciding
+    when to run OCI/GPU workloads in SPCS vs. external K8s or OpenShift 5.\n\n\U0001F4DA
+    Official References:\n• Snowpark Container Services Overview: https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview\n•
+    Red Hat OpenShift 5: https://www.redhat.com/en/technologies/cloud-computing/openshift-5\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  year: '2026'
+  stars: 5
+  ai_summary: "Translating SPCS Image Repositories, Compute Pools, Service Spec YAML,
+    and default-deny External Access Integrations into Kubernetes concepts—and deciding
+    when to run OCI/GPU workloads in SPCS vs. external K8s or OpenShift 5.\n\n\U0001F4DA
+    Official References:\n• Snowpark Container Services Overview: https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview\n•
+    Red Hat OpenShift 5: https://www.redhat.com/en/technologies/cloud-computing/openshift-5\n\n---\n❄️
+    Companion Snowflake Hub & Blueprint #100: https://nubenetes.com/snowflake/\n\U0001F310
+    More Videos: https://nubenetes.com/videos/"
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLWWYjsdvUwVE:
+  title: 'Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes,
+    IaC & Cortex AI'
+  description: '17-part progressive English masterclass (6 Long Deep Dives + 1 Two-Host
+    Podcast + 10 Technical Shorts) companion to https://nubenetes.com/snowflake/ (Blueprint
+    #100). Covers the 3-layer shared-data SaaS architecture, native Apache Iceberg
+    tables & Apache Polaris REST Catalog, Snowpark Container Services (SPCS) managed
+    Kubernetes vs. AKS/EKS/GKE/OpenShift 5, zero-ACCOUNTADMIN Multi-IaC (Terraform,
+    OpenTofu, Pulumi), snow CLI, Schemachange, dbt Slim CI, Zero-Copy Clone PR pipelines
+    across GitHub Actions, Azure DevOps, GitLab CI, and Jenkins, Snowflake Native
+    Git, Apache Airflow 3 vs. Dynamic Tables, Cortex AI & MCP, and Credit FinOps in
+    Euros (€).'
+  year: '2026'
+  stars: 5
+  ai_summary: '17-part progressive English masterclass (6 Long Deep Dives + 1 Two-Host
+    Podcast + 10 Technical Shorts) companion to https://nubenetes.com/snowflake/ (Blueprint
+    #100). Covers the 3-layer shared-data SaaS architecture, native Apache Iceberg
+    tables & Apache Polaris REST Catalog, Snowpark Container Services (SPCS) managed
+    Kubernetes vs. AKS/EKS/GKE/OpenShift 5, zero-ACCOUNTADMIN Multi-IaC (Terraform,
+    OpenTofu, Pulumi), snow CLI, Schemachange, dbt Slim CI, Zero-Copy Clone PR pipelines
+    across GitHub Actions, Azure DevOps, GitLab CI, and Jenkins, Snowflake Native
+    Git, Apache Airflow 3 vs. Dynamic Tables, Cortex AI & MCP, and Credit FinOps in
+    Euros (€).'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLSiV_fcUcoHc:
+  title: 'Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s &
+    Mosaic AI'
+  description: '17-part progressive English masterclass (6 Long Deep Dives + 1 Two-Host
+    Podcast + 10 Technical Shorts) companion to https://nubenetes.com/databricks/
+    (Blueprint #99). Covers split Control vs. Compute Planes across AWS, Azure Databricks
+    (first-party), and GCP, Delta Lake Liquid Clustering and UniForm Iceberg, Unity
+    Catalog governance and Metric Views MCP, Multi-IaC (Terraform, OpenTofu, Bicep/AVM,
+    Pulumi) and Asset Bundles (DABs), Multi-CI/CD pipelines (GitHub Actions, Azure
+    DevOps, GitLab CI, Jenkins OIDC), Apache Airflow 3 orchestration, AKS/EKS/GKE/OpenShift
+    5 integration, Mosaic AI, MLflow 3, and DBU FinOps in Euros (€).'
+  year: '2026'
+  stars: 5
+  ai_summary: '17-part progressive English masterclass (6 Long Deep Dives + 1 Two-Host
+    Podcast + 10 Technical Shorts) companion to https://nubenetes.com/databricks/
+    (Blueprint #99). Covers split Control vs. Compute Planes across AWS, Azure Databricks
+    (first-party), and GCP, Delta Lake Liquid Clustering and UniForm Iceberg, Unity
+    Catalog governance and Metric Views MCP, Multi-IaC (Terraform, OpenTofu, Bicep/AVM,
+    Pulumi) and Asset Bundles (DABs), Multi-CI/CD pipelines (GitHub Actions, Azure
+    DevOps, GitLab CI, Jenkins OIDC), Apache Airflow 3 orchestration, AKS/EKS/GKE/OpenShift
+    5 integration, Mosaic AI, MLflow 3, and DBU FinOps in Euros (€).'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLDUUxWPCUnQs:
+  title: 'Nubenetes Cloud Data & Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow
+    3 & K8s'
+  description: '20-part progressive English masterclass (7 Long Deep Dives + 1 Two-Host
+    Podcast + 12 Technical Shorts) companion to https://nubenetes.com/lakehouse-data-platforms/
+    (Blueprint #98). Bridges beginner DevOps/SRE mental models through Staff/Principal
+    architecture: Apache Iceberg v3, Delta UniForm, Apache Hudi, Unity Catalog, Apache
+    Polaris, 8-platform comparison (Databricks, Snowflake, Fabric, BigQuery, Redshift/S3
+    Tables, ClickHouse, Trino, DuckDB), sovereign air-gapped Kubernetes & Red Hat
+    OpenShift 5, Apache Airflow 3 vs. Dagster/Lakeflow/Dynamic Tables, Multi-IaC (Terraform,
+    OpenTofu, Bicep, Pulumi, Crossplane), Multi-CI/CD pipelines (GitHub Actions, Azure
+    DevOps, GitLab CI, Jenkins, Argo CD/Flux), governed MCP semantic layers, EU Data
+    Act (Jan 2027), and Euro (€) FinOps.'
+  year: '2026'
+  stars: 5
+  ai_summary: '20-part progressive English masterclass (7 Long Deep Dives + 1 Two-Host
+    Podcast + 12 Technical Shorts) companion to https://nubenetes.com/lakehouse-data-platforms/
+    (Blueprint #98). Bridges beginner DevOps/SRE mental models through Staff/Principal
+    architecture: Apache Iceberg v3, Delta UniForm, Apache Hudi, Unity Catalog, Apache
+    Polaris, 8-platform comparison (Databricks, Snowflake, Fabric, BigQuery, Redshift/S3
+    Tables, ClickHouse, Trino, DuckDB), sovereign air-gapped Kubernetes & Red Hat
+    OpenShift 5, Apache Airflow 3 vs. Dagster/Lakeflow/Dynamic Tables, Multi-IaC (Terraform,
+    OpenTofu, Bicep, Pulumi, Crossplane), Multi-CI/CD pipelines (GitHub Actions, Azure
+    DevOps, GitLab CI, Jenkins, Argo CD/Flux), governed MCP semantic layers, EU Data
+    Act (Jan 2027), and Euro (€) FinOps.'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLYLndwQDYq9I:
+  title: 'Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes &
+    AI Agents'
+  description: '32-part progressive masterclass (10 Long Deep Dives + 2 Two-Host NotebookLM
+    Podcasts EN/ES + 20 Technical Shorts) companion to Nubenetes Blueprint #82 (https://nubenetes.com/forward-deployed-engineering/):
+
+
+    • Modules [01/10]–[03/10]: Origins at Palantir (~2009) through 2026 AI labs, the
+    4-stage embedded-to-upstream loop, FDE vs. Core SWE / AI Engineer / Solutions
+    Architect, MCP, SKILL.md, Context Engineering & Hybrid RAG.
+
+    • Modules [04/10]–[07/10]: Hyperscaler & Kubernetes deep dives across Microsoft
+    Azure & AKS (Foundry, Foundry IQ, AGC & MIT pilot roie9876/azure-fde), AWS & Amazon
+    EKS (Bedrock AgentCore, EKS Auto Mode & AI-DLC), Google Cloud & GKE (Vertex AI
+    Agent Engine, ADK & VPC-SC), and Red Hat OpenShift 5.x (HyperShift, OVN-Kubernetes,
+    OpenShift AI & Sovereign Air-Gapped K8s).
+
+    • Modules [08/10]–[10/10]: Multi-Cloud FDE decision matrix, Zero-Trust Identity
+    / Promptfoo Evals / Arize Phoenix / OpenTelemetry GenAI, GitOps IaC handover,
+    and EUR (€) FinOps.
+
+    • Flagship Audio Overviews: Two-host Deep Dive Podcasts in English and Spanish
+    (strictly isolated in PLBMAtCXWYfZA and PLB-3xSV3dAoU).
+
+    • Companion Shorts [S01/20]–[S20/20]: High-density 60–90s takeaways across every
+    module.
+
+
+    Note: roie9876/azure-fde is covered candidly as an emerging MIT-licensed pilot;
+    never send private customer data to anonymous public editions.'
+  year: '2026'
+  stars: 5
+  ai_summary: '32-part progressive masterclass (10 Long Deep Dives + 2 Two-Host NotebookLM
+    Podcasts EN/ES + 20 Technical Shorts) companion to Nubenetes Blueprint #82 (https://nubenetes.com/forward-deployed-engineering/):
+
+
+    • Modules [01/10]–[03/10]: Origins at Palantir (~2009) through 2026 AI labs, the
+    4-stage embedded-to-upstream loop, FDE vs. Core SWE / AI Engineer / Solutions
+    Architect, MCP, SKILL.md, Context Engineering & Hybrid RAG.
+
+    • Modules [04/10]–[07/10]: Hyperscaler & Kubernetes deep dives across Microsoft
+    Azure & AKS (Foundry, Foundry IQ, AGC & MIT pilot roie9876/azure-fde), AWS & Amazon
+    EKS (Bedrock AgentCore, EKS Auto Mode & AI-DLC), Google Cloud & GKE (Vertex AI
+    Agent Engine, ADK & VPC-SC), and Red Hat OpenShift 5.x (HyperShift, OVN-Kubernetes,
+    OpenShift AI & Sovereign Air-Gapped K8s).
+
+    • Modules [08/10]–[10/10]: Multi-Cloud FDE decision matrix, Zero-Trust Identity
+    / Promptfoo Evals / Arize Phoenix / OpenTelemetry GenAI, GitOps IaC handover,
+    and EUR (€) FinOps.
+
+    • Flagship Audio Overviews: Two-host Deep Dive Podcasts in English and Spanish
+    (strictly isolated in PLBMAtCXWYfZA and PLB-3xSV3dAoU).
+
+    • Companion Shorts [S01/20]–[S20/20]: High-density 60–90s takeaways across every
+    module.
+
+
+    Note: roie9876/azure-fde is covered candidly as an emerging MIT-licensed pilot;
+    never send private customer data to anonymous public editions.'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLfkep3Pg5NfA:
+  title: 'Nubenetes GCP Gemini Cloud Assist: Enterprise Operations, Security & FinOps'
+  description: 'Complete 30-part architectural masterclass (8 deep dives + 4 Deep
+    Dive Podcasts EN/ES + 18 Technical Shorts) covering Google Cloud Gemini Cloud
+    Assist — GCP''s official multi-agent AI operations & SRE collaborator. Progresses
+    from executive ROI, lifecycle AI Ops, and junior on-call workflows to Staff SRE
+    / CISO internals: Investigations with ranked source-linked Observations and Google
+    Support handoffs, Proactive Alert & Cost Optimization Agents (Private Preview
+    for Premium Support), Two-Mode Identity (End-User IAM vs. dedicated Agent Identity
+    service account), VPC Service Controls (Aug 4, 2026), Cloud Audit Logs (geminicloudassist.googleapis.com),
+    MCP Agents-as-Tools (ask_cloud_assist, design_infra, investigate_issue for Antigravity,
+    Gemini CLI & Cursor), Application Design Center (ADC) intent-driven Terraform
+    blueprints, Cloud Hub Optimization, Eventarc → Cloud Run functions automation,
+    and seat-based Enterprise EUR (€) pricing (€41.40–€49.68/user/mo + Premium Support
+    gating).'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Complete 30-part architectural masterclass (8 deep dives + 4 Deep Dive
+    Podcasts EN/ES + 18 Technical Shorts) covering Google Cloud Gemini Cloud Assist
+    — GCP''s official multi-agent AI operations & SRE collaborator. Progresses from
+    executive ROI, lifecycle AI Ops, and junior on-call workflows to Staff SRE / CISO
+    internals: Investigations with ranked source-linked Observations and Google Support
+    handoffs, Proactive Alert & Cost Optimization Agents (Private Preview for Premium
+    Support), Two-Mode Identity (End-User IAM vs. dedicated Agent Identity service
+    account), VPC Service Controls (Aug 4, 2026), Cloud Audit Logs (geminicloudassist.googleapis.com),
+    MCP Agents-as-Tools (ask_cloud_assist, design_infra, investigate_issue for Antigravity,
+    Gemini CLI & Cursor), Application Design Center (ADC) intent-driven Terraform
+    blueprints, Cloud Hub Optimization, Eventarc → Cloud Run functions automation,
+    and seat-based Enterprise EUR (€) pricing (€41.40–€49.68/user/mo + Premium Support
+    gating).'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM:
+  title: 'Nubenetes AWS Ops Agent: Enterprise Operations, Security & FinOps'
+  description: 'Complete 30-part architectural masterclass (8 deep dives + 4 Deep
+    Dive Podcasts EN/ES + 18 Technical Shorts) covering AWS Ops Agent — formerly AWS
+    DevOps Agent (GA March 31, 2026; renamed and expanded at AWS re:Invent 2026, December
+    2, 2026). Progresses from executive ROI, outage economics, and junior on-call
+    workflows to Staff SRE / CISO internals: Agent Spaces & Constellations, Mitigation
+    Plans with rollback, Critical Paths topology, Managed/Custom Memories, GA Code
+    Change Risk Analysis, Tag-Based IAM, IAM Identity Center, AWS PrivateLink, CMK
+    encryption, Prompt Injection Protection, GovCloud (US-West), Ops Agent Skills,
+    Specialists (Networking, FinOps, Well-Architected, AI Workload Ops), Custom Agents,
+    Remote MCP (Kiro & Claude Code) & A2A servers, Terraform/CDK/CloudFormation IaC,
+    Azure multi-cloud connectors, Cloud Intelligence Dashboards (OASIS), and pay-as-you-go
+    EUR (€) pricing (€0.00 idle, 30%/75%/100% AWS Support credits).'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Complete 30-part architectural masterclass (8 deep dives + 4 Deep Dive
+    Podcasts EN/ES + 18 Technical Shorts) covering AWS Ops Agent — formerly AWS DevOps
+    Agent (GA March 31, 2026; renamed and expanded at AWS re:Invent 2026, December
+    2, 2026). Progresses from executive ROI, outage economics, and junior on-call
+    workflows to Staff SRE / CISO internals: Agent Spaces & Constellations, Mitigation
+    Plans with rollback, Critical Paths topology, Managed/Custom Memories, GA Code
+    Change Risk Analysis, Tag-Based IAM, IAM Identity Center, AWS PrivateLink, CMK
+    encryption, Prompt Injection Protection, GovCloud (US-West), Ops Agent Skills,
+    Specialists (Networking, FinOps, Well-Architected, AI Workload Ops), Custom Agents,
+    Remote MCP (Kiro & Claude Code) & A2A servers, Terraform/CDK/CloudFormation IaC,
+    Azure multi-cloud connectors, Cloud Intelligence Dashboards (OASIS), and pay-as-you-go
+    EUR (€) pricing (€0.00 idle, 30%/75%/100% AWS Support credits).'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLelL9hvj6Tfo:
+  title: 'Nubenetes AI Engineering: History, SWE vs. AI Engineer, DevOps/SRE & Evals'
+  description: '18-part architectural and career masterclass (6 Classic deep dives
+    + 2 Deep Dive Podcasts EN/ES + 10 Technical Shorts) companion to Nubenetes Visual
+    Architecture Blueprint #76 (https://nubenetes.com/ai-engineering/): traces 76
+    years of AI from Alan Turing and the 2017 Transformer authors to production Agentic
+    AI, compares Software Engineer vs. AI Engineer vs. DevOps/SRE (AI Platform & AgentOps),
+    breaks down the +6% Entry → +19% Staff compensation curve (USD & €), replaces
+    pure unit tests with Promptfoo/DeepEval golden evals and OWASP/NIST/NeMo guardrails,
+    debunks the PhD myth, and teaches when deterministic code beats LLMs.'
+  year: '2026'
+  stars: 5
+  ai_summary: '18-part architectural and career masterclass (6 Classic deep dives
+    + 2 Deep Dive Podcasts EN/ES + 10 Technical Shorts) companion to Nubenetes Visual
+    Architecture Blueprint #76 (https://nubenetes.com/ai-engineering/): traces 76
+    years of AI from Alan Turing and the 2017 Transformer authors to production Agentic
+    AI, compares Software Engineer vs. AI Engineer vs. DevOps/SRE (AI Platform & AgentOps),
+    breaks down the +6% Entry → +19% Staff compensation curve (USD & €), replaces
+    pure unit tests with Promptfoo/DeepEval golden evals and OWASP/NIST/NeMo guardrails,
+    debunks the PhD myth, and teaches when deterministic code beats LLMs.'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLRghby2v9o6Q:
+  title: 'Nubenetes Azure SRE Agent: Enterprise Operations, Security & FinOps'
+  description: 30-part masterclass (8 architectural deep dives + 4 Deep Dive Podcasts
+    EN/ES + 18 Technical Shorts) covering Azure SRE Agent from executive ROI and junior
+    on-call workflows to Staff/CISO architecture and EUR FinOps. Includes the 3 operational
+    patterns, Review vs. Autonomous run modes, Retained Operational Memory, the 4
+    defense-in-depth security pillars (per-agent micro-VM sandbox, Identity Sidecar,
+    Entra Agent ID, VNet injection, Allow/Ask/Deny guardrails), the 5 extensibility
+    primitives (Private Plugins Marketplace, custom YAML subagents, Python Code Interpreter,
+    MCP connectors with 60s self-healing heartbeats, Stop/PostToolUse lifecycle hooks),
+    Build & Ignite 2026 updates (Bicep IaC, GitHub Enterprise, Microsoft Teams @mentions,
+    AWS/GCP preview connectors, A2A collaboration), the Azure SRE Agent FinOps Plugin
+    (18-section live Dashboard, weekly Decision Briefing, 7 slash commands including
+    /finops-rightsizing-advisor, ARM MCP connector, Managed/Subscription/Tenant scopes,
+    read-only script guardrails, 5-step setup, Alpha limits), and AAU pricing in Euros
+    (€).
+  year: '2026'
+  stars: 5
+  ai_summary: 30-part masterclass (8 architectural deep dives + 4 Deep Dive Podcasts
+    EN/ES + 18 Technical Shorts) covering Azure SRE Agent from executive ROI and junior
+    on-call workflows to Staff/CISO architecture and EUR FinOps. Includes the 3 operational
+    patterns, Review vs. Autonomous run modes, Retained Operational Memory, the 4
+    defense-in-depth security pillars (per-agent micro-VM sandbox, Identity Sidecar,
+    Entra Agent ID, VNet injection, Allow/Ask/Deny guardrails), the 5 extensibility
+    primitives (Private Plugins Marketplace, custom YAML subagents, Python Code Interpreter,
+    MCP connectors with 60s self-healing heartbeats, Stop/PostToolUse lifecycle hooks),
+    Build & Ignite 2026 updates (Bicep IaC, GitHub Enterprise, Microsoft Teams @mentions,
+    AWS/GCP preview connectors, A2A collaboration), the Azure SRE Agent FinOps Plugin
+    (18-section live Dashboard, weekly Decision Briefing, 7 slash commands including
+    /finops-rightsizing-advisor, ARM MCP connector, Managed/Subscription/Tenant scopes,
+    read-only script guardrails, 5-step setup, Alpha limits), and AAU pricing in Euros
+    (€).
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/playlist?list=PLdo13p7J73n4:
+  title: 'Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps & Air-Gapped'
+  description: '25-part architectural masterclass (8 deep dives + 1 Deep Dive Podcast
+    + 16 Technical Shorts) companion to https://nubenetes.com/project-management-methodology/
+    covering AI Software Factories from beginner foundations to Staff/Enterprise architecture:
+    the 5-level maturity ladder to Lights-Off Dark Factories, Javier Garzás''s 8-step
+    loop & Post-Scrum (SWE/DevOps/SRE/IaC), GitHub Actions & Copilot Coding Agent
+    (grounded in return(GiS);''s demo), Azure DevOps Pipelines + Microsoft Foundry/AKS,
+    GitLab Duo, AWS AI-DLC, OpenGitOps/Argo CD, Step 5 PR review bottleneck & Promptfoo/Langfuse
+    evals, gVisor/OIDC Zero-Trust security, Public vs On-Prem vLLM vs Air-Gapped Sovereign
+    topologies, FinOps in Euros (€), and 2027 AI-PM Product Discovery.'
+  year: '2026'
+  stars: 5
+  ai_summary: '25-part architectural masterclass (8 deep dives + 1 Deep Dive Podcast
+    + 16 Technical Shorts) companion to https://nubenetes.com/project-management-methodology/
+    covering AI Software Factories from beginner foundations to Staff/Enterprise architecture:
+    the 5-level maturity ladder to Lights-Off Dark Factories, Javier Garzás''s 8-step
+    loop & Post-Scrum (SWE/DevOps/SRE/IaC), GitHub Actions & Copilot Coding Agent
+    (grounded in return(GiS);''s demo), Azure DevOps Pipelines + Microsoft Foundry/AKS,
+    GitLab Duo, AWS AI-DLC, OpenGitOps/Argo CD, Step 5 PR review bottleneck & Promptfoo/Langfuse
+    evals, gVisor/OIDC Zero-Trust security, Public vs On-Prem vLLM vs Air-Gapped Sovereign
+    topologies, FinOps in Euros (€), and 2027 AI-PM Product Discovery.'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: false
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/uNG9UgJpbe4:
+  title: '[S10/10] Stage-1 Bicep/AVM + Stage-2 TF/Pulumi + DABs Pattern [Short]'
+  description: 'Official @nubenetes architectural Short: [S10/10] Stage-1 Bicep/AVM
+    + Stage-2 TF/Pulumi + DABs Pattern [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S10/10] Stage-1 Bicep/AVM
+    + Stage-2 TF/Pulumi + DABs Pattern [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/wPT0aIpAtmg:
+  title: '[S09/10] Databricks CI/CD: GH Actions, ADO, GitLab & Jenkins OIDC [Short]'
+  description: 'Official @nubenetes architectural Short: [S09/10] Databricks CI/CD:
+    GH Actions, ADO, GitLab & Jenkins OIDC [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S09/10] Databricks CI/CD:
+    GH Actions, ADO, GitLab & Jenkins OIDC [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/IVX9IxBYXr4:
+  title: '[S08/10] Stop the 2–3x All-Purpose Cluster DBU Tax (€) [Short]'
+  description: 'Official @nubenetes architectural Short: [S08/10] Stop the 2–3x All-Purpose
+    Cluster DBU Tax (€) [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S08/10] Stop the 2–3x All-Purpose
+    Cluster DBU Tax (€) [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/dzp0uXQ0FSg:
+  title: '[S07/10] Mosaic AI Vector Search & Delegated MCP Identity [Short]'
+  description: 'Official @nubenetes architectural Short: [S07/10] Mosaic AI Vector
+    Search & Delegated MCP Identity [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S07/10] Mosaic AI Vector
+    Search & Delegated MCP Identity [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/0PpAToSuID8:
+  title: '[S06/10] Databricks Asset Bundles (DABs) & Airflow 3 OIDC [Short]'
+  description: 'Official @nubenetes architectural Short: [S06/10] Databricks Asset
+    Bundles (DABs) & Airflow 3 OIDC [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S06/10] Databricks Asset
+    Bundles (DABs) & Airflow 3 OIDC [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/zW5X9GALUU0:
+  title: '[S05/10] 2-Stage Terraform State: Avoid Chicken-and-Egg Errors [Short]'
+  description: 'Official @nubenetes architectural Short: [S05/10] 2-Stage Terraform
+    State: Avoid Chicken-and-Egg Errors [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S05/10] 2-Stage Terraform
+    State: Avoid Chicken-and-Egg Errors [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/p5d0CDZxoKE:
+  title: '[S04/10] Unity Catalog vs. Legacy hive_metastore [Short]'
+  description: 'Official @nubenetes architectural Short: [S04/10] Unity Catalog vs.
+    Legacy hive_metastore [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S04/10] Unity Catalog vs.
+    Legacy hive_metastore [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/oYktmUDf38U:
+  title: '[S03/10] Liquid Clustering + UniForm: Bye Hive Partitioning [Short]'
+  description: 'Official @nubenetes architectural Short: [S03/10] Liquid Clustering
+    + UniForm: Bye Hive Partitioning [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S03/10] Liquid Clustering
+    + UniForm: Bye Hive Partitioning [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/JQOb5f0wPD8:
+  title: '[S02/10] Why Azure Databricks Feels Native: Entra, VNet & ADLS [Short]'
+  description: 'Official @nubenetes architectural Short: [S02/10] Why Azure Databricks
+    Feels Native: Entra, VNet & ADLS [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S02/10] Why Azure Databricks
+    Feels Native: Entra, VNet & ADLS [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/6iHmOXj0UnE:
+  title: '[S01/10] Control Plane vs. Classic & Serverless Compute in 60s [Short]'
+  description: 'Official @nubenetes architectural Short: [S01/10] Control Plane vs.
+    Classic & Serverless Compute in 60s [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S01/10] Control Plane vs.
+    Classic & Serverless Compute in 60s [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/pv_HrMzzi3E:
+  title: '[S12/12] OpenTofu, Pulumi, Bicep, Crossplane & Atlantis GitOps [Short]'
+  description: 'Official @nubenetes architectural Short: [S12/12] OpenTofu, Pulumi,
+    Bicep, Crossplane & Atlantis GitOps [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S12/12] OpenTofu, Pulumi,
+    Bicep, Crossplane & Atlantis GitOps [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/J0mIHXz3osA:
+  title: '[S11/12] GitHub Actions vs. ADO vs. GitLab vs. Jenkins for Data IaC [Short]'
+  description: 'Official @nubenetes architectural Short: [S11/12] GitHub Actions vs.
+    ADO vs. GitLab vs. Jenkins for Data IaC [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S11/12] GitHub Actions vs.
+    ADO vs. GitLab vs. Jenkins for Data IaC [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/vW0R1GORmig:
+  title: '[S10/12] EU Data Act (Jan 2027) & Iceberg Exit Plans [Short]'
+  description: 'Official @nubenetes architectural Short: [S10/12] EU Data Act (Jan
+    2027) & Iceberg Exit Plans [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S10/12] EU Data Act (Jan
+    2027) & Iceberg Exit Plans [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/bUTmZ29ERXo:
+  title: '[S09/12] Airflow 3 vs. Dagster vs. Lakeflow vs. Dynamic Tables [Short]'
+  description: 'Official @nubenetes architectural Short: [S09/12] Airflow 3 vs. Dagster
+    vs. Lakeflow vs. Dynamic Tables [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S09/12] Airflow 3 vs. Dagster
+    vs. Lakeflow vs. Dynamic Tables [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/zG798bZEqQc:
+  title: '[S08/12] Apache Airflow 3 Task Execution API & @asset Scheduling [Short]'
+  description: 'Official @nubenetes architectural Short: [S08/12] Apache Airflow 3
+    Task Execution API & @asset Scheduling [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S08/12] Apache Airflow 3
+    Task Execution API & @asset Scheduling [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/-PkUXSR490A:
+  title: '[S07/12] DuckDB Under 500 GB: Cut Warehouse Credits to €0 [Short]'
+  description: 'Official @nubenetes architectural Short: [S07/12] DuckDB Under 500
+    GB: Cut Warehouse Credits to €0 [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S07/12] DuckDB Under 500
+    GB: Cut Warehouse Credits to €0 [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/6n2CrdHiw4E:
+  title: '[S06/12] ClickHouse, Trino & Spark Operator on OpenShift 5 [Short]'
+  description: 'Official @nubenetes architectural Short: [S06/12] ClickHouse, Trino
+    & Spark Operator on OpenShift 5 [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S06/12] ClickHouse, Trino
+    & Spark Operator on OpenShift 5 [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/sAGOMvIS8iY:
+  title: '[S05/12] Can You Run Databricks or Snowflake On-Prem Air-Gapped? [Short]'
+  description: 'Official @nubenetes architectural Short: [S05/12] Can You Run Databricks
+    or Snowflake On-Prem Air-Gapped? [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S05/12] Can You Run Databricks
+    or Snowflake On-Prem Air-Gapped? [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/OPVmczP2hKw:
+  title: '[S04/12] Unity Catalog vs. Apache Polaris: Open Metadata [Short]'
+  description: 'Official @nubenetes architectural Short: [S04/12] Unity Catalog vs.
+    Apache Polaris: Open Metadata [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S04/12] Unity Catalog vs.
+    Apache Polaris: Open Metadata [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/YR_XV3zj4hU:
+  title: '[S03/12] Iceberg vs. Delta UniForm vs. Hudi: Which Format Wins? [Short]'
+  description: 'Official @nubenetes architectural Short: [S03/12] Iceberg vs. Delta
+    UniForm vs. Hudi: Which Format Wins? [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S03/12] Iceberg vs. Delta
+    UniForm vs. Hudi: Which Format Wins? [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/n-hNJcDVrNs:
+  title: '[S02/12] Lakehouse Explained in 60s Using Kubernetes Analogies [Short]'
+  description: 'Official @nubenetes architectural Short: [S02/12] Lakehouse Explained
+    in 60s Using Kubernetes Analogies [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S02/12] Lakehouse Explained
+    in 60s Using Kubernetes Analogies [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/FXCFPPLFTko:
+  title: '[S01/12] Why Data Platforms Are Often #1 on Your Cloud Bill [Short]'
+  description: 'Official @nubenetes architectural Short: [S01/12] Why Data Platforms
+    Are Often #1 on Your Cloud Bill [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S01/12] Why Data Platforms
+    Are Often #1 on Your Cloud Bill [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/7NpZ6SYuEmk:
+  title: '[S20/20] EUR (€) FinOps for FDE: Pilot Paradox, Caching & ROI [Short]'
+  description: 'Official @nubenetes architectural Short: [S20/20] EUR (€) FinOps for
+    FDE: Pilot Paradox, Caching & ROI [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S20/20] EUR (€) FinOps for
+    FDE: Pilot Paradox, Caching & ROI [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/N4vb-Ukmcp4:
+  title: '[S19/20] FDE Handover Checklist: GitOps, IaC & Runbooks [Short]'
+  description: 'Official @nubenetes architectural Short: [S19/20] FDE Handover Checklist:
+    GitOps, IaC & Runbooks [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S19/20] FDE Handover Checklist:
+    GitOps, IaC & Runbooks [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/_KcSOCtXQ5Y:
+  title: '[S18/20] OpenTelemetry GenAI & Arize Phoenix: Tracing Field Agents [Short]'
+  description: 'Official @nubenetes architectural Short: [S18/20] OpenTelemetry GenAI
+    & Arize Phoenix: Tracing Field Agents [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S18/20] OpenTelemetry GenAI
+    & Arize Phoenix: Tracing Field Agents [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/vanGRdmBPQk:
+  title: '[S17/20] Citation Is Not Correctness Proof: Promptfoo CI Gates [Short]'
+  description: 'Official @nubenetes architectural Short: [S17/20] Citation Is Not
+    Correctness Proof: Promptfoo CI Gates [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S17/20] Citation Is Not Correctness
+    Proof: Promptfoo CI Gates [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/yIbOvuOHHqw:
+  title: '[S16/20] Cloud-Agnostic vs. Managed Cloud FDE Trade-Off [Short]'
+  description: 'Official @nubenetes architectural Short: [S16/20] Cloud-Agnostic vs.
+    Managed Cloud FDE Trade-Off [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S16/20] Cloud-Agnostic vs.
+    Managed Cloud FDE Trade-Off [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/NnKgOBlN3Kc:
+  title: '[S15/20] Azure vs. AWS vs. GCP vs. OpenShift 5.x: FDE Verdict [Short]'
+  description: 'Official @nubenetes architectural Short: [S15/20] Azure vs. AWS vs.
+    GCP vs. OpenShift 5.x: FDE Verdict [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S15/20] Azure vs. AWS vs.
+    GCP vs. OpenShift 5.x: FDE Verdict [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/k6QP_6EJ4mo:
+  title: '[S14/20] Air-Gapped & EU Sovereign FDE: vLLM & llm-d On-Prem [Short]'
+  description: 'Official @nubenetes architectural Short: [S14/20] Air-Gapped & EU
+    Sovereign FDE: vLLM & llm-d On-Prem [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S14/20] Air-Gapped & EU Sovereign
+    FDE: vLLM & llm-d On-Prem [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/gR8zCNAyB3A:
+  title: '[S13/20] Red Hat OpenShift 5.x: HyperShift, OVN-K8s & Lightspeed [Short]'
+  description: 'Official @nubenetes architectural Short: [S13/20] Red Hat OpenShift
+    5.x: HyperShift, OVN-K8s & Lightspeed [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S13/20] Red Hat OpenShift
+    5.x: HyperShift, OVN-K8s & Lightspeed [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/J8O6dONgmfQ:
+  title: '[S12/20] GCP VPC Service Controls: Stopping Field Agent Leaks [Short]'
+  description: 'Official @nubenetes architectural Short: [S12/20] GCP VPC Service
+    Controls: Stopping Field Agent Leaks [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S12/20] GCP VPC Service Controls:
+    Stopping Field Agent Leaks [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/LVMr_gkQ3zc:
+  title: '[S11/20] Google Cloud GKE, ADK & Gemini Cloud Assist for FDE [Short]'
+  description: 'Official @nubenetes architectural Short: [S11/20] Google Cloud GKE,
+    ADK & Gemini Cloud Assist for FDE [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S11/20] Google Cloud GKE,
+    ADK & Gemini Cloud Assist for FDE [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/e0rw6hKEmhM:
+  title: '[S10/20] AWS Pod Identity & PrivateLink for Embedded FDE Agents [Short]'
+  description: 'Official @nubenetes architectural Short: [S10/20] AWS Pod Identity
+    & PrivateLink for Embedded FDE Agents [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S10/20] AWS Pod Identity
+    & PrivateLink for Embedded FDE Agents [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/yhaKBEQdywo:
+  title: '[S09/20] AWS Bedrock AgentCore & EKS Auto Mode for FDE Agents [Short]'
+  description: 'Official @nubenetes architectural Short: [S09/20] AWS Bedrock AgentCore
+    & EKS Auto Mode for FDE Agents [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S09/20] AWS Bedrock AgentCore
+    & EKS Auto Mode for FDE Agents [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/70hPzF1jd4g:
+  title: '[S08/20] Azure AKS & Foundry IQ: Public vs. Private Isolation [Short]'
+  description: 'Official @nubenetes architectural Short: [S08/20] Azure AKS & Foundry
+    IQ: Public vs. Private Isolation [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S08/20] Azure AKS & Foundry
+    IQ: Public vs. Private Isolation [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/3GQJd9xd12o:
+  title: '[S07/20] Azure FDE (MIT Pilot): 13 Design Skills & 8 MCP Tools [Short]'
+  description: 'Official @nubenetes architectural Short: [S07/20] Azure FDE (MIT Pilot):
+    13 Design Skills & 8 MCP Tools [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S07/20] Azure FDE (MIT Pilot):
+    13 Design Skills & 8 MCP Tools [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/kU1zihMp4q8:
+  title: '[S06/20] 12-Factor Agents: Why Demo Bots Fail in Production [Short]'
+  description: 'Official @nubenetes architectural Short: [S06/20] 12-Factor Agents:
+    Why Demo Bots Fail in Production [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S06/20] 12-Factor Agents:
+    Why Demo Bots Fail in Production [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
+https://www.youtube.com/shorts/Atr2B6c9hF8:
+  title: '[S05/20] MCP & SKILL.md: Killing N-by-M Enterprise Glue Code [Short]'
+  description: 'Official @nubenetes architectural Short: [S05/20] MCP & SKILL.md:
+    Killing N-by-M Enterprise Glue Code [Short]'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Official @nubenetes architectural Short: [S05/20] MCP & SKILL.md: Killing
+    N-by-M Enterprise Glue Code [Short]'
+  language: English
+  resource_type: Video
+  complexity: Intermediate
+  is_microservice: false
+  is_featured_video: true
+  is_short: true
+  is_podcast: false
+  is_nubenetes: true
+  is_enriched: true
+  video_order: 25
+  technology: Cloud Native
+  category: Architecture and Cloud Strategy
+  status: online
+  addition_method: automatic
+  health_score: 100.0
+  last_checked: 1798531671
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T09:07:51.136945+01:00'
+  last_ai_eval: '2026-12-29T09:07:51.136945+01:00'
+  company: Nubenetes
+  geo_region: spain
+  hierarchy:
+  - Cloud Native
+  - Video Masterclasses
+  tags:
+  - '[GUIDE]'
+  v1_locations:
+  - docs/index.md
+  v2_locations:
+  - index.md
+  youtube_mosaic: {}
+  source_provenance: Official @nubenetes YouTube Channel
